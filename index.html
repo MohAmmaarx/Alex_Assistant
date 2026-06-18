@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="console">
+
+    <header class="console-header">
+
+        <div class="header-identity">
+            <span class="status-dot"></span>
+
+            <div class="header-text">
+                <p class="wordmark">ALEX ASSISTANT</p>
+                <p class="substatus">ONLINE</p>
+            </div>
+        </div>
+
+
+        <label class="theme-toggle">
+
+            <input type="checkbox" id="theme-switch">
+
+            <span class="sun">☀️</span>
+            <span class="moon">🌙</span>
+
+            <span class="toggle-knob"></span>
+
+        </label>
+
+    </header>
+
+
+    <div id="chat" class="chat-log"></div>
+
+
+    <div class="console-input">
+
+        <span class="prompt-glyph">></span>
+
+        <input 
+            id="message"
+            type="text"
+            placeholder="Type a message..."
+        >
+
+        <button id="send-btn">
+            Send
+        </button>
+
+    </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
